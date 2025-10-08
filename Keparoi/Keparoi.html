@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yläpalkki</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #333;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        .navbar h1 {
+            margin: 0;
+            font-size: 1.5em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+
+        .nav-links a:hover {
+            background-color: #555;
+        }
+
+        /* Mobiilinäkymä */
+        @media (max-width: 600px) {
+            .nav-links {
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                right: 20px;
+                background-color: #333;
+                display: none;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+                cursor: pointer;
+            }
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>Keparoi Joukkue</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="keparoi.html">Keparoi</a>
+            <a href="pelaajalista.html">Pelaajalista</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('navLinks');
+            nav.classList.toggle('show');
+        }
+    </script>
+
+</body>
+
+<head>
+    <title>Keparoi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="author" content="Justus">
+    <!-- lisää meta-elementtejä -->
+    <link href="tyyli.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+    <!-- tähän tulee sivun sisältö -->
+    <header>
+        <h1>Keparoi</h1>
+        <p>Tällä sivulla Keparoi joukkueesta tietoja</p>
+        <img src="Kuvat/Keparoi logo.png" alt="Keparoi logo">
+    </header>
+    <h2>Keparoi historia</h2>
+    <p>Keparoi perustettiin 2010 Helsingissä ja pelaa miesten Eteläsuomen alueen 5 divisioonassa</p>
+    <p2>Keparoi on voittoa tavoittelematon urheilu seura joka on osallistunut jalkapallon lisäksi polttopallon
+        suomenmestaruuskisoihin voittaen Suomenmestaruuden vuonna 2019 ja on edelleen hallitseva mestari (kisoja ei ole
+        järjestetty tämän ylivoimaisen voiton jälkeen)
+    </p2>
+    <h3>Linkit</h3>
+    <p><a href="https://www.instagram.com/keparoi/">Instagram</a></p>
+    <p><a href="https://tulospalvelu.palloliitto.fi/team/57671/info">Palloliitto</a></p>
+    <p><a href="https://www.facebook.com/keparoi/?locale=fi_FI">Facebook</a></p>
+</body>
+
+</html>

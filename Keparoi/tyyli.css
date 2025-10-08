@@ -1,0 +1,29 @@
+:root {
+    --primary-color: var(--primary-color)
+}
+
+body {
+    color: rgb(255, 240, 0);
+    background-color: rgb(113, 19, 17);
+}
+
+header,
+footer,
+body {
+    text-align: center;
+}
+
+h1 {
+    color: rgb(255, 240, 0)
+}
+
+@media only screen and (min-width: 441px) {
+    body {
+        background-color: rgb(111, 38, 61)
+    }
+}
+
+.Joukkuekuva {
+    width: 50%;
+    max-width: 500px;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yläpalkki</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #333;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        .navbar h1 {
+            margin: 0;
+            font-size: 1.5em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+
+        .nav-links a:hover {
+            background-color: #555;
+        }
+
+        /* Mobiilinäkymä */
+        @media (max-width: 600px) {
+            .nav-links {
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                right: 20px;
+                background-color: #333;
+                display: none;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+                cursor: pointer;
+            }
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>Keparoi Joukkue</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="keparoi.html">Keparoi</a>
+            <a href="pelaajalista.html">Pelaajalista</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('navLinks');
+            nav.classList.toggle('show');
+        }
+    </script>
+
+</body>
+
+<head>
+    <title>Keparoi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="author" content="Justus">
+    <!-- lisää meta-elementtejä -->
+    <link href="tyyli.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+    <header>Pelaajalista 2025</header>
+    <ul>
+        <li>#1 Heiskanen Arttu</li>
+        <li>#2 Kovaniemii Samuli</li>
+        <li>#3 Degerstedt Oliver</li>
+        <li>#5 Ruuskanen Mika-Matti</li>
+        <li>#8 Virtanen Nikolas</li>
+        <li>#10 Kare Justus</li>
+        <li>#11 Kangas Leevi</li>
+        <li>#12 Toure Naby</li>
+        <li>#13 Leppänen Turkka Taneli</li>
+        <li>#14 Melasniemi Kristo</li>
+        <li>#15 Nikander Valtteri</li>
+        <li>#16 Sallinen Ville</li>
+        <li>#18 Dudek Mateusz</li>
+        <li>#20 Kekoni Leevi</li>
+        <li>#21 Säärelä Kalle</li>
+        <li>#22 Luu Phuc</li>
+        <li>#24 Amanatey Samuel</li>
+        <li>#25 Lehtiranta Jarkko</li>
+        <li>#27 Sotrbacka Valter</li>
+        <li>#28 Vidgren Ilmari</li>
+        <li>#29 Alho Tuomas</li>
+        <li>#32 Määttä Ville</li>
+        <li>#33 Mäkinen Sonny</li>
+        <li>#34 Pelkonen Sami</li>
+        <li>#35 Coleman Niall</li>
+        <li>#38 Grunthal Lauri</li>
+        <li>#40 Tyyskä Ville</li>
+        <li>#42 Nirhamo Pessi</li>
+        <li>#43 Törhönen Juho</li>
+        <li>#45 Raitanen Vili</li>
+        <li>#48 Franck Arttu</li>
+    </ul>
+    <img src="Kuvat/Keparoi Team 50%.jpg" alt="Joukkue kuva">
+</body>
+
+</html>
